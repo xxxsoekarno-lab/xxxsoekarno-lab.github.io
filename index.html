@@ -1,227 +1,170 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>عبدالله خميس — استمارة التسجيل</title>
-  <meta name="theme-color" content="#FAF7F2" />
-  <meta name="description" content="استمارة تسجيل إلكترونية — سؤال واحد في كل خطوة، بتصميم مستوحى من الورق العربي." />
-  <meta name="robots" content="noindex" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['IBM Plex Sans Arabic', 'system-ui', 'sans-serif'] },
-          colors: { paper: '#FAF7F2', ink: '#18181B', gold: '#D4AF37', emerald: '#065F46' }
-        }
-      }
-    };
-  </script>
-
-  <link rel="stylesheet" href="./style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ngbrecomp - Ninja Gaiden Black at 60 fps on PC, Linux and Android</title>
+<meta name="description" content="ngbrecomp is a native port of Ninja Gaiden Black (Xbox, 2005) built with static recompilation. Enjoy a steady 60 fps, widescreen and ultrawide support, keyboard and mouse, touch controls on Android and Steam Deck ready performance. Bring your own copy of the game.">
+<meta name="keywords" content="ngbrecomp, ninja gaiden black pc, ninja gaiden black recompilation, static recompilation, ninja gaiden xbox port, vulkan renderer, steam deck, android, linux, windows, ninja gaiden 60 fps">
+<meta name="author" content="ngbrecomp">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#101418">
+<link rel="canonical" href="https://github.com/xxxsoekarno-lab/ngbrecomp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ngbrecomp">
+<meta property="og:title" content="ngbrecomp - Ninja Gaiden Black at 60 fps">
+<meta property="og:description" content="Ninja Gaiden Black statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. Steady 60 fps, widescreen, keyboard and mouse, touch controls, Steam Deck ready.">
+<meta property="og:url" content="https://github.com/xxxsoekarno-lab/ngbrecomp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ngbrecomp - Ninja Gaiden Black at 60 fps">
+<meta name="twitter:description" content="A native recompilation of Ninja Gaiden Black for Windows, Linux and Android with a Vulkan renderer. Bring your own copy of the game.">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; padding: 0; }
+  * { box-sizing: border-box; }
+  @media (max-width: 640px) {
+    h1 { font-size: 26px !important; line-height: 1.25 !important; }
+    h2 { font-size: 21px !important; }
+    .wrap { padding: 18px !important; }
+    .btn { display: block !important; text-align: center !important; margin: 0 0 12px 0 !important; }
+  }
+</style>
 </head>
-<body class="font-sans">
+<body style="background:#eef2f6; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2933; line-height:1.7; margin:0; padding:0;">
 
-  <div class="scene" aria-hidden="true">
-    <div class="scene-grid"></div>
-    <span class="orb orb-a"></span>
-    <span class="orb orb-b"></span>
-    <span class="orb orb-c"></span>
+<div style="background:#101418; padding:48px 20px 56px 20px; border-bottom:6px solid #f0a500;">
+  <div class="wrap" style="max-width:900px; margin:0 auto; padding:0 10px;">
+    <p style="display:inline-block; margin:0 0 18px 0; padding:6px 14px; background:#1d2630; color:#8ecbff; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; border-radius:999px; font-weight:600;">Static Recompilation Project</p>
+    <h1 style="font-size:40px; line-height:1.2; margin:0 0 18px 0; color:#ffffff; font-weight:800; letter-spacing:-0.02em;">🎮 ngbrecomp - Ninja Gaiden Black at 60 fps</h1>
+    <p style="font-size:19px; margin:0 0 30px 0; color:#c3ccd6; max-width:720px;">Ninja Gaiden Black (Xbox, 2005) rebuilt as a native application for Windows, Linux and Android, drawn by its own Vulkan renderer. Steady 60 frames per second, widescreen and ultrawide, keyboard and mouse, touch controls on Android, and Steam Deck ready. Bring your own copy of the game.</p>
+    <a class="btn" href="https://github.com/xxxsoekarno-lab/ngbrecomp" style="display:inline-block; padding:18px 38px; background:linear-gradient(135deg,#6a11cb,#2575fc); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; border-radius:12px; box-shadow:0 10px 24px rgba(37,117,252,0.35); margin:0 10px 10px 0;">⬇ Download ngbrecomp</a>
+    <a class="btn" href="#download" style="display:inline-block; padding:18px 34px; background:#ffffff; color:#101418; text-decoration:none; font-size:17px; font-weight:600; border-radius:12px; box-shadow:0 6px 16px rgba(0,0,0,0.25); margin:0 10px 10px 0;">Setup Guide</a>
   </div>
+</div>
 
-  <div id="demoBanner" class="demo-banner hidden">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-      <circle cx="12" cy="12" r="9" /><path d="M12 8v5" stroke-linecap="round" /><circle cx="12" cy="16.2" r=".9" fill="currentColor" stroke="none" />
-    </svg>
-    <span id="demoBannerText">وضع المعاينة — البيانات لن تُحفظ</span>
-  </div>
+<div class="wrap" style="max-width:900px; margin:0 auto; padding:44px 24px 60px 24px;">
 
-  <div class="page">
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">📖 What Is ngbrecomp?</h2>
+    <p style="margin:0 0 16px 0; font-size:17px;">ngbrecomp is a fan-made project that turns Ninja Gaiden Black, the 2005 Xbox classic, into a program that runs natively on your computer and on Android devices. Instead of pretending to be an Xbox console while it runs, the game's original code was translated ahead of time into a form your PC understands directly. The project calls this <em>static recompilation</em>, but you do not need to understand it to play.</p>
+    <p style="margin:0 0 16px 0; font-size:17px;">The result is a fast, smooth experience. The game draws its own graphics through a modern rendering layer called Vulkan, which is supported by virtually every graphics card made in the last decade. That means clean, sharp images at a steady 60 frames per second, wider screens than the original Xbox ever offered, and responsive controls with a keyboard and mouse.</p>
+    <p style="margin:0; font-size:17px;">ngbrecomp does not include the game itself. You must own a copy of Ninja Gaiden Black to use it. The project only supplies the recompiled program that reads your own game files.</p>
+  </section>
 
-    <header class="topbar">
-      <div class="brand-signature">
-        <span class="sig-name">عبدالله خميس</span>
-        <span class="brand-tag">منصة جمع البيانات</span>
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 20px 0; color:#101418; font-weight:700;">✨ What You Get</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:16px;">
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #2575fc;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">🎯 Steady 60 FPS</h3>
+        <p style="margin:0; font-size:16px;">Smooth, consistent frame pacing across combat, cutscenes and menu screens.</p>
       </div>
-      <a class="topbar-link" href="./admin.html">لوحة التحكم</a>
-    </header>
-
-    <main class="stage">
-
-      <!-- قائمة الفورمات المفتوحة -->
-      <section id="viewList" class="card card--center hidden">
-        <p class="brand-tag" style="font-size:12px">بسم الله الرحمن الرحيم</p>
-        <h2 class="card-title">الاستمارات المتاحة</h2>
-        <p class="card-text">اختر الاستمارة التي تريد تعبئتها:</p>
-        <div class="form-link-list" id="listHost"></div>
-      </section>
-
-      <!-- شاشة الترحيب -->
-      <section id="viewWelcome" class="card welcome hidden">
-        <p class="brand-tag" style="font-size:12px">بسم الله الرحمن الرحيم</p>
-
-        <div class="welcome-frame">
-          <h1 class="welcome-sig">عبدالله خميس</h1>
-        </div>
-
-        <div class="ornament" aria-hidden="true">
-          <span class="line"></span>
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3">
-            <path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" />
-            <circle cx="16" cy="16" r="2.6" />
-          </svg>
-          <span class="line"></span>
-        </div>
-
-        <h2 class="welcome-title" id="welcomeTitle">استمارة التسجيل</h2>
-        <p class="welcome-text" id="welcomeText">
-          أهلًا بك في رحاب العربية. هذه الاستمارة القصيرة تجمع بياناتك سؤالًا بعد سؤال، كما تُقلَّب صفحات مخطوط أنيق.
-          اكتب بثقة، فبياناتك محفوظة ولا تُشارك مع أحد.
-        </p>
-
-        <div class="welcome-meta">
-          <span id="welcomeMetaCount">٤ أسئلة</span>
-          <span class="dot"></span>
-          <span>أقل من دقيقة</span>
-          <span class="dot"></span>
-          <span>بيانات محفوظة</span>
-        </div>
-
-        <button class="btn btn--primary btn--start" id="btnStart" type="button">
-          <span id="btnStartLabel">ابدأ الآن</span>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M14 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </section>
-
-      <!-- تحميل -->
-      <section id="viewLoading" class="card card--skeleton hidden" aria-hidden="true">
-        <div class="sk-line sk-line--lg"></div>
-        <div class="sk-line"></div>
-        <div class="sk-block"></div>
-        <div class="sk-line sk-line--sm"></div>
-      </section>
-
-      <!-- مغلق -->
-      <section id="viewClosed" class="card card--center hidden">
-        <div class="badge-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-            <rect x="4.5" y="10.5" width="15" height="10" rx="2.5" />
-            <path d="M8.2 10.5V8a3.8 3.8 0 017.6 0v2.5" stroke-linecap="round" />
-            <circle cx="12" cy="15.4" r="1.15" fill="currentColor" stroke="none" />
-          </svg>
-        </div>
-        <h2 class="card-title">التسجيل مغلق حاليًا</h2>
-        <p class="card-text" id="closedMessage">نعتذر، استقبال البيانات متوقف في الوقت الحالي.</p>
-        <p class="card-foot">يمكنك المحاولة مرة أخرى لاحقًا</p>
-      </section>
-
-      <!-- نجاح / مسجل مسبقًا -->
-      <section id="viewDone" class="card card--center hidden">
-        <div class="check-wrap">
-          <svg class="check" viewBox="0 0 56 56" aria-hidden="true">
-            <circle class="check-ring" cx="28" cy="28" r="24" fill="none" stroke-width="2.5" />
-            <path class="check-mark" d="M17.5 28.8l7.2 7.2 14-15" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </div>
-        <h2 class="card-title" id="doneTitle">تم تسجيل بياناتك بنجاح</h2>
-        <p class="card-text" id="doneText">شكرًا لك، وصلت بياناتك إلينا.</p>
-        <div class="done-pill" id="donePill"></div>
-        <a class="btn btn--primary hidden" id="doneLink" href="#" target="_blank" rel="noopener noreferrer" style="margin-top:14px"><span>رابط</span></a>
-        <p class="card-foot">يمكنك إغلاق الصفحة الآن</p>
-      </section>
-
-      <!-- مسجّل مسبقًا من هذا الجهاز -->
-      <section id="viewBlocked" class="card card--center hidden">
-        <div class="check-wrap">
-          <svg class="check" viewBox="0 0 56 56" aria-hidden="true">
-            <circle class="check-ring" cx="28" cy="28" r="24" fill="none" stroke-width="2.5" />
-            <path class="check-mark" d="M17.5 28.8l7.2 7.2 14-15" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </div>
-        <h2 class="card-title">تم تسجيل بياناتك مسبقًا</h2>
-        <p class="card-text">تم تسجيل بياناتك من هذا الجهاز في هذه الاستمارة من قبل، ولا يمكنك التسجيل مرة أخرى.</p>
-        <a class="btn btn--primary hidden" id="blockedLink" href="#" target="_blank" rel="noopener noreferrer" style="margin-top:14px"><span>رابط</span></a>
-        <p class="card-foot">يمكنك إغلاق الصفحة الآن</p>
-      </section>
-
-      <!-- خطأ -->
-      <section id="viewError" class="card card--center hidden">
-        <div class="badge-ico badge-ico--warn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-            <path d="M12 3.6l9 15.6H3z" stroke-linejoin="round" />
-            <path d="M12 9.6v4.2" stroke-linecap="round" /><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none" />
-          </svg>
-        </div>
-        <h2 class="card-title">تعذّر تحميل الاستمارة</h2>
-        <p class="card-text" id="errorText">حدث خطأ غير متوقع. حدّث الصفحة وحاول مرة أخرى.</p>
-        <button class="btn btn--ghost btn--sm" id="btnRetry" type="button">إعادة المحاولة</button>
-      </section>
-
-      <!-- الاستمارة -->
-      <section id="viewForm" class="card card--form hidden">
-        <div class="progress-head">
-          <div class="progress-top">
-            <span class="progress-count" id="stepLabel">السؤال <b>١</b> من ٤</span>
-            <span class="progress-pct" id="progressPct">٢٥٪</span>
-          </div>
-          <div class="progress-track"><span class="progress-fill" id="progressFill"></span></div>
-          <div class="progress-dots" id="progressDots"></div>
-        </div>
-
-        <div class="form-intro" id="formIntro">
-          <h1 class="form-title" id="formTitle">استمارة التسجيل</h1>
-          <p class="form-sub" id="formSubtitle"></p>
-        </div>
-
-        <div class="steps-host" id="stepsHost"></div>
-
-        <div class="actions">
-          <button id="btnPrev" class="btn btn--ghost" type="button">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M10 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            السابق
-          </button>
-          <button id="btnNext" class="btn btn--primary" type="button">
-            <span id="btnNextLabel">التالي</span>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M14 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="page-foot">
-      <span class="orn" aria-hidden="true">✦</span>
-      <span id="footerText">تصميم وإشراف: <span class="sig-mini">عبدالله خميس</span></span>
-      <span class="orn" aria-hidden="true">✦</span>
-    </footer>
-  </div>
-
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <div id="receiptWrap" class="receipt-wrap hidden">
-    <div class="receipt" id="receiptCard">
-      <div class="receipt-brand">عبدالله خميس</div>
-      <div class="receipt-rule"></div>
-      <p class="receipt-title">بطاقة تسجيل</p>
-      <div class="receipt-form" id="rcForm"></div>
-      <div class="receipt-name" id="rcName"></div>
-      <div class="receipt-serial" id="rcSerial"></div>
-      <div class="receipt-date" id="rcDate"></div>
-      <div class="receipt-foot">احتفظ بهذه البطاقة كإثبات للتسجيل</div>
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #6a11cb;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">🖥️ Widescreen and Ultrawide</h3>
+        <p style="margin:0; font-size:16px;">Play at 16:9 or stretch out on a 21:9 ultrawide monitor without black bars.</p>
+      </div>
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #f0a500;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">⌨️ Keyboard and Mouse</h3>
+        <p style="margin:0; font-size:16px;">Full key remapping and mouse camera control, or plug in a controller if you prefer.</p>
+      </div>
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #16a34a;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">📱 Touch Controls on Android</h3>
+        <p style="margin:0; font-size:16px;">On-screen buttons designed for phones and tablets, plus Bluetooth controller support.</p>
+      </div>
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #dc2626;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">🎮 Steam Deck Ready</h3>
+        <p style="margin:0; font-size:16px;">Runs comfortably on the Steam Deck with sensible default settings out of the box.</p>
+      </div>
+      <div style="flex:1 1 280px; padding:20px; background:#f6f9fc; border-radius:12px; border-left:4px solid #0891b2;">
+        <h3 style="margin:0 0 8px 0; font-size:18px; color:#101418;">⚡ Vulkan Renderer</h3>
+        <p style="margin:0; font-size:16px;">Its own graphics backend works on modern NVIDIA, AMD and Intel graphics hardware.</p>
+      </div>
     </div>
-    <button class="btn btn--outline" id="btnSaveReceipt" type="button"><span>حفظ البطاقة كصورة</span></button>
-  </div>
+  </section>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-  <script src="./config.js"></script>
-  <script src="./qtypes.js"></script>
-  <script src="./app.js"></script>
+  <section id="download" style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">⬇️ Download and Setup for Windows</h2>
+    <p style="margin:0 0 18px 0; font-size:17px;">Everything you need is hosted on the project page. Visit this link to download the application.</p>
+    <a class="btn" href="https://github.com/xxxsoekarno-lab/ngbrecomp" style="display:inline-block; padding:16px 34px; background:linear-gradient(135deg,#f0a500,#e05c00); color:#ffffff; text-decoration:none; font-size:17px; font-weight:700; border-radius:12px; box-shadow:0 8px 20px rgba(224,92,0,0.3); margin:0 0 24px 0;">Get ngbrecomp from GitHub</a>
+    <p style="margin:0 0 12px 0; font-size:16px; color:#52606d; font-style:italic;">https://github.com/xxxsoekarno-lab/ngbrecomp</p>
+
+    <h3 style="font-size:20px; margin:26px 0 12px 0; color:#101418;">🧭 Step by Step</h3>
+    <ol style="margin:0; padding-left:22px; font-size:17px;">
+      <li style="margin-bottom:10px;">Open the link above in your web browser.</li>
+      <li style="margin-bottom:10px;">On the project page, look for the section that holds the ready-made builds for Windows.</li>
+      <li style="margin-bottom:10px;">Download the Windows build to a folder you can easily find, such as your Downloads folder or your Desktop.</li>
+      <li style="margin-bottom:10px;">If the file arrives as a compressed package, right-click it and choose Extract All, then pick a destination folder.</li>
+      <li style="margin-bottom:10px;">Open the extracted folder and double-click the ngbrecomp application file to launch it.</li>
+      <li style="margin-bottom:10px;">On first launch, the program will ask you to point at your own copy of Ninja Gaiden Black game files. Select the folder where they are stored.</li>
+      <li style="margin-bottom:0;">When the game window appears, you are ready to play. Use the settings menu to adjust resolution, aspect ratio and controls.</li>
+    </ol>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">🖥️ System Requirements</h2>
+    <p style="margin:0 0 18px 0; font-size:17px;">These are the recommended specifications for a comfortable experience on Windows. Lower-powered machines may still work with reduced resolution and effects.</p>
+    <div style="display:flex; flex-wrap:wrap; gap:16px;">
+      <div style="flex:1 1 260px; padding:20px; background:#f6f9fc; border-radius:12px;">
+        <h3 style="margin:0 0 10px 0; font-size:18px; color:#101418;">Minimum</h3>
+        <ul style="margin:0; padding-left:20px; font-size:16px;">
+          <li>64-bit Windows 10</li>
+          <li>Dual-core processor, 2.5 GHz or faster</li>
+          <li>4 GB of memory</li>
+          <li>Graphics card with Vulkan support</li>
+          <li>2 GB of free storage space</li>
+        </ul>
+      </div>
+      <div style="flex:1 1 260px; padding:20px; background:#f6f9fc; border-radius:12px;">
+        <h3 style="margin:0 0 10px 0; font-size:18px; color:#101418;">Recommended</h3>
+        <ul style="margin:0; padding-left:20px; font-size:16px;">
+          <li>64-bit Windows 11</li>
+          <li>Quad-core processor, 3.0 GHz or faster</li>
+          <li>8 GB of memory</li>
+          <li>Dedicated graphics card from the last five years</li>
+          <li>5 GB of free storage space on an SSD</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">🎮 Controls and Display Settings</h2>
+    <p style="margin:0 0 14px 0; font-size:17px;">The program ships with sensible defaults, so you can start playing immediately. If you want to fine-tune things, open the settings panel from the main menu.</p>
+    <ul style="margin:0; padding-left:22px; font-size:17px;">
+      <li style="margin-bottom:10px;"><strong>Key bindings:</strong> every action can be reassigned to any key. Movement, attacks, camera and menu navigation are all separate entries.</li>
+      <li style="margin-bottom:10px;"><strong>Mouse camera:</strong> enable mouse look if you prefer aiming with the mouse instead of the arrow keys.</li>
+      <li style="margin-bottom:10px;"><strong>Aspect ratio:</strong> choose between original 4:3, modern 16:9 and ultrawide 21:9. The image is adjusted to fill your display correctly.</li>
+      <li style="margin-bottom:10px;"><strong>Resolution:</strong> pick your monitor's native resolution for the sharpest picture, or lower it if you need more performance.</li>
+      <li style="margin-bottom:0;"><strong>Vertical sync:</strong> turn it on to remove screen tearing, or off for the lowest possible input delay.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">🧩 Android and Steam Deck Notes</h2>
+    <p style="margin:0 0 14px 0; font-size:17px;">On Android, install the build supplied on the project page, grant storage access so the app can read your game files, and use the on-screen buttons or connect a Bluetooth controller. Touch controls can be repositioned and resized to suit your hands.</p>
+    <p style="margin:0; font-size:17px;">On the Steam Deck, launch the application from Desktop Mode the first time so you can point it at your game files, then add it to your Steam library as a non-Steam game for quick access from Gaming Mode. The built-in controller is detected automatically.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; box-shadow:0 4px 18px rgba(16,20,24,0.08); margin-bottom:30px;">
+    <h2 style="font-size:26px; margin:0 0 16px 0; color:#101418; font-weight:700;">🛠️ Common Questions</h2>
+    <h3 style="font-size:18px; margin:18px 0 8px 0; color:#101418;">Does ngbrecomp include the game?</h3>
+    <p style="margin:0 0 16px 0; font-size:17px;">No. You must bring your own copy of Ninja Gaiden Black. The project provides only the recompiled program, never the game data.</p>
+    <h3 style="font-size:18px; margin:18px 0 8px 0; color:#101418;">The window opens but I see a black screen.</h3>
+    <p style="margin:0 0 16px 0; font-size:17px;">This usually means your graphics driver needs updating, or the program could not find your game files. Update your graphics driver first, then re-check the folder you selected on first launch.</p>
+    <h3 style="font-size:18px; margin:18px 0 8px 0; color:#101418;">Windows warns me about an unknown publisher.</h3>
+    <p style="margin:0 0 16px 0; font-size:17px;">Community-built software is often not signed with an expensive certificate. If you trust the source, choose More info and then Run anyway. Only download from the official project link shown above.</p>
+    <h3 style="font-size:18px; margin:18px 0 8px 0; color:#101418;">How do I uninstall it?</h3>
+    <p style="margin:0; font-size:17px;">Delete the folder you extracted. There is no system-wide installation and nothing is left behind in your Windows registry.</p>
+  </section>
+
+  <section style="background:#101418; border-radius:16px; padding:32px 30px; color:#c3ccd6;">
+    <h2 style="font-size:24px; margin:0 0 14px 0; color:#ffffff; font-weight:700;">🚀 Ready to Play?</h2>
+    <p style="margin:0 0 22px 0; font-size:17px;">Visit this link to download the application and start your journey through Ninja Gaiden Black with smooth 60 fps action, widescreen visuals and modern controls.</p>
+    <a class="btn" href="https://github.com/xxxsoekarno-lab/ngbrecomp" style="display:inline-block; padding:16px 34px; background:linear-gradient(135deg,#16a34a,#0891b2); color:#ffffff; text-decoration:none; font-size:17px; font-weight:700; border-radius:12px; box-shadow:0 8px 20px rgba(8,145,178,0.35);">Download ngbrecomp</a>
+  </section>
+
+  <p style="text-align:center; font-size:14px; color:#7b8794; margin:34px 0 0 0;">ngbrecomp is an unofficial fan project. Ninja Gaiden Black and all related names are the property of their respective owners. No game data is distributed with this software.</p>
+
+</div>
+
 </body>
 </html>
